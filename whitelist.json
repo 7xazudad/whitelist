@@ -1,3 +1,19 @@
 {
-  "WhitelistedUsers": {}
+  "WhitelistedUsers": {
+    "798957568890241084": {
+      "hash": "4ca7b19c3cbfa63ec1e50226bab93149c8722459906762931cb28f13978d6a90fcbebcadaac827e5908cf2bb6ff5c6185fbb2bc8ac9108bb803427c3492a90d3",
+      "attackable": false,
+      "level": 3,
+      "tags": [
+        {
+          "text": "XAZU OWNER",
+          "color": [
+            255,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  }
 }
